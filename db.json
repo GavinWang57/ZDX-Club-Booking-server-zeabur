@@ -1,0 +1,68 @@
+{
+  "bookings": [
+    {
+      "id": "1",
+      "userId": "1",
+      "name": "姓名",
+      "phone": "0912123456",
+      "service": "紫微命盤",
+      "date": "2026-02-02",
+      "time": "2",
+      "comment": "訊息",
+      "agreement": true,
+      "status": "pending",
+      "remark": "預設預約紀錄"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "管理員",
+      "email": "zdx@zdx.com",
+      "password": "zdx123",
+      "role": "admin",
+      "remark": "預設管理員帳號"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "title": "Hello World",
+      "content": "這是一篇測試文章"
+    }
+  ],
+  "services": [
+    {
+      "id": "card1",
+      "value": "紫微命盤",
+      "title": "紫微命盤",
+      "price": "$6,666",
+      "image": "../assets/images/reserve/service.png",
+      "alt": "紫微命盤"
+    },
+    {
+      "id": "card2",
+      "value": "擇日開運",
+      "title": "擇日開運",
+      "price": "$6,666",
+      "image": "../assets/images/reserve/service2.png",
+      "alt": "擇日開運"
+    },
+    {
+      "id": "card3",
+      "value": "小流年運勢分析",
+      "title": "小流年運勢分析",
+      "price": "$6,666",
+      "image": "../assets/images/reserve/service3.jpg",
+      "alt": "小流年運勢分析"
+    },
+    {
+      "id": "card4",
+      "value": "因緣與感情合盤",
+      "title": "因緣與感情合盤",
+      "price": "$6,666",
+      "image": "../assets/images/reserve/service4.png",
+      "alt": "因緣與感情合盤"
+    }
+  ]
+}

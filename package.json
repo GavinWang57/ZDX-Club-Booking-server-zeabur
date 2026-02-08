@@ -1,0 +1,21 @@
+{
+  "name": "zdx-club-booking-server-zeabur",
+  "version": "1.0.0",
+  "description": "豬大仙命理俱樂部 JSON Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "json-server --watch db.json --port 3000"
+  },
+  "keywords": [
+    "json-server",
+    "api",
+    "mock"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "json-server": "^0.17.4",
+    "json-server-auth": "^2.1.0"
+  }
+}

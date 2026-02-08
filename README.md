@@ -381,20 +381,32 @@ ZDX-Club-Booking-server-zeabur/
 - [Zeabur 文件](https://zeabur.com/docs)
 - [GitHub Repository](https://github.com/GavinWang57/ZDX-Club-Booking-server-zeabur)
 
-時段代碼
-value: "1", label: "上午9:00"
-value: "2", label: "上午10:00"
-value: "3", label: "上午11:00"
-value: "4", label: "下午15:00"
-value: "5", label: "下午16:00"
-value: "6", label: "下午17:00"
-value: "7", label: "晚上19:00"
-value: "8", label: "晚上20:00"
-value: "9", label: "晚上21:00"
+## 📋 Bookings 欄位值設定
 
-bookings status 狀態
-Pending: 待處理/待審核
-Confirmed: 已確認
-Cancelled: 已取消
-Completed: 已完成
-Expired: 已逾期
+### Time（時段代碼）
+
+`bookings` 資源中的 `time` 欄位使用以下代碼：
+
+| Value | Label     |
+| ----- | --------- |
+| "1"   | 上午9:00  |
+| "2"   | 上午10:00 |
+| "3"   | 上午11:00 |
+| "4"   | 下午15:00 |
+| "5"   | 下午16:00 |
+| "6"   | 下午17:00 |
+| "7"   | 晚上19:00 |
+| "8"   | 晚上20:00 |
+| "9"   | 晚上21:00 |
+
+### Status（狀態代碼）
+
+`bookings` 資源中的 `status` 欄位使用以下值：
+
+| Status    | 說明          |
+| --------- | ------------- |
+| pending   | 待處理/待審核 |
+| confirmed | 已確認        |
+| cancelled | 已取消        |
+| completed | 已完成        |
+| expired   | 已逾期        |

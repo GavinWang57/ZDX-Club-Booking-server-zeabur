@@ -5,7 +5,7 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "json-server --watch db.json --port 3000"
+    "dev": "json-server-auth --watch db.json --port 3000"
   },
   "keywords": [
     "json-server",

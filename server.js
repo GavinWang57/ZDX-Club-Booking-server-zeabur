@@ -52,6 +52,6 @@ const port = process.env.PORT || 3000;
 // 關鍵點：一定要監聽 '0.0.0.0'，這代表接受來自容器外部的所有連線
 server.listen(port, "0.0.0.0", () => {
   console.log(`🚀 步道系統後端啟動成功！`);
-  console.log(`📡 目前 Port：${port}`);
+  console.log(`📡 http://localhost:${port}`);
   console.log(`📂 目前資料庫檔案位置：${dbPath}`);
 });

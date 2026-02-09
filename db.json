@@ -12,16 +12,35 @@
       "agreement": true,
       "status": "pending",
       "remark": "預設預約紀錄"
+    },
+    {
+      "service": "擇日開運",
+      "date": "2026-02-08",
+      "time": "2",
+      "name": "王",
+      "phone": "0911222333",
+      "email": "wang@zdx.com",
+      "comment": "我要預約",
+      "agreement": true,
+      "id": "_wdw4Br"
     }
   ],
   "users": [
     {
-      "id": "1",
-      "name": "管理員",
-      "email": "zdx@zdx.com",
-      "password": "zdx123",
+      "email": "admin@zdx.com",
+      "password": "$2a$10$pl2TB9q65YUCVIPeTDIYf.xyInyavH/WncEWkK1LYhNhE8JwClCaa",
+      "name": "豬大仙",
       "role": "admin",
-      "remark": "預設管理員帳號"
+      "remark": "預設管理員帳號",
+      "id": 1
+    },
+    {
+      "email": "user@zdx.com",
+      "password": "$2a$10$f0T/DFquYN/WfwUL5V3eheWDHQNdsPaCVrveYDOXrmNPRCClvODn2",
+      "name": "預設使用者",
+      "role": "user",
+      "remark": "預設使用者帳號",
+      "id": 2
     }
   ],
   "posts": [

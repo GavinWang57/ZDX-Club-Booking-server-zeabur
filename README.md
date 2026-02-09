@@ -84,10 +84,10 @@ npm install
 ### 2. 啟動開發伺服器
 
 ```bash
-# 方式一：使用 Node.js 啟動（推薦，與雲端環境一致）
+# 使用 Node.js 啟動（推薦，與雲端環境一致）
 npm start
 
-# 方式二：使用 json-server watch 模式
+# 或使用開發模式
 npm run dev
 ```
 
@@ -338,11 +338,11 @@ curl -X POST https://your-app.zeabur.app/bookings \
 # 安裝依賴
 npm install
 
-# 啟動開發伺服器
-npm run dev
-
-# 或使用 start
+# 啟動開發伺服器（使用 server.js）
 npm start
+
+# 或使用開發模式
+npm run dev
 ```
 
 API 將在 `http://localhost:3000` 運行。
